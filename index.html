@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu, Sayangku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Audio Player -->
+    <div class="audio-player" id="audioPlayer">
+        <audio id="backgroundMusic" loop>
+            <source src="audio/yung kai - do you think you could love me (official lyric video).mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung elemen audio.
+        </audio>
+        <div class="audio-controls">
+            <button class="audio-btn" id="playBtn">🎵 Putar Musik</button>
+            <button class="audio-btn" id="pauseBtn">⏸️ Jeda</button>
+            <button class="audio-btn" id="volumeUp">🔊</button>
+            <button class="audio-btn" id="volumeDown">🔉</button>
+            <span class="volume-text" id="volumeText">Volume: 50%</span>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="heart-decoration heart-1">❤️</div>
+        <div class="heart-decoration heart-2">❤️</div>
+        <div class="heart-decoration heart-3">❤️</div>
+        <div class="heart-decoration heart-4">❤️</div>
+        
+        <div class="header">
+            <h1>Untuk Kamu, Sayangku Aprilia💕</h1>
+            <p class="subtitle">Sebuah pesan kecil dari hatiku untukmu</p>
+        </div>
+        
+        <!-- Gallery Section -->
+        <div class="gallery-section">
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="img/1.jpeg" alt="Love 1" class="gallery-img">
+                    <div class="gallery-overlay">Pertemuan Pertama 💖</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/2.jpeg" alt="Love 2" class="gallery-img">
+                    <div class="gallery-overlay">Kenangan Indah 🌸</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/3.jpeg" alt="Love 3" class="gallery-img">
+                    <div class="gallery-overlay">Bersama Selamanya 🌟</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Photo Placeholder dengan Gambar -->
+        <div class="photo-container">
+            <img src="img/10.jpeg" alt="Foto Kita" class="couple-photo">
+            <div class="photo-overlay">
+                <p>Kita Berdua 💖</p>
+            </div>
+        </div>
+        
+        <div class="message-container">
+            <h2>Untuk seseorang yang paling aku cintai</h2>
+            <p class="message" id="romanticMessage">
+               Kau datang seperti cahaya di tengah gelap yang panjang, membuatku tahu bagaimana rasanya dicintai dengan lembut, dan mencintai tanpa takut.
+                <br><br>
+                Di sampingmu, dunia terasa lebih hidup.
+Hangatmu menenangkan, senyummu membuat hari hariku terasa bahagia.
+Dan aku… hanyalah seseorang yang beruntung
+karena semesta mengizinkanku mengenalmu.
+<br><br> 
+Aku tahu, aku bukan sosok yang mudah kau pahami.
+Kadang aku diam, terlalu dingin, seolah tak peduli.
+Tapi percayalah, di balik sikap itu ada cinta yang luas—
+begitu luas hingga aku sendiri tenggelam di dalamnya.
+                <br><br>
+
+Maaf bila keegoisanku pernah membuatmu lelah,
+bila ucapanku tanpa sadar melukai hati kecil mu itu.
+Aku sedang belajar… belajar mencintaimu dengan cara yang benar,
+bukan hanya dengan rasa, tapi juga dengan kesabaran.
+                <br><br>
+                April, terima kasih telah menjadi rumah
+tempat aku pulang dari segala resah.
+Terima kasih karena kau tetap di sini,
+saat dunia terasa sunyi dan aku hanya punya namamu.
+                <br><br>
+                Aku mencintaimu—bukan karena aku tak bisa tanpamu,
+tapi karena bersamamu, aku menemukan diriku yang sesungguhnya.
+Kau adalah alasan dari setiap senyumku,
+dan doa yang tak pernah berhenti ku bisikkan pada malam.
+                <br><br>
+            </p>
+        </div>
+        
+        <!-- Custom Message Creator -->
+        <div class="message-creator">
+            <h3>Pesan kecil💌</h3>
+            <div class="creator-controls">
+                <button class="creator-btn" data-type="love">💖 Cinta</button>
+                <button class="creator-btn" data-type="promise">🤝 Maaf</button>
+                <button class="creator-btn" data-type="memory">📸 Kenangan</button>
+                <button class="creator-btn" data-type="future">🌈 Masa Depan</button>
+            </div>
+            <div class="message-preview" id="customMessage">
+                Pilih jenis pesan di atas untuk memulai...
+            </div>
+            <button class="save-btn" id="saveMessage">Simpan Pesan 💾</button>
+        </div>
+        
+        <!-- Flower Animation Section -->
+        <div class="flower-animation-section">
+            <h3>Bunga untuk mu 🌷</h3>
+            <div class="flower-buttons">
+                <button class="flower-btn" id="sendRoses">
+                    <span class="flower-icon">🌹</span>
+                    <span class="flower-text">Kirim Bunga Mawar</span>
+                </button>
+                <button class="flower-btn" id="sendBouquet">
+                    <span class="flower-icon">💐</span>
+                    <span class="flower-text">Kirim Buket Bunga</span>
+                </button>
+                <button class="flower-btn" id="sendFlowers">
+                    <span class="flower-icon">🌸</span>
+                    <span class="flower-text">Kirim Bunga Cantik</span>
+                </button>
+                <button class="flower-btn" id="sendAllFlowers">
+                    <span class="flower-icon">🌺</span>
+                    <span class="flower-text">Kirim Semua Bunga</span>
+                </button>
+            </div>
+            <div class="flower-message" id="flowerMessage"></div>
+        </div>
+        
+        <div class="memory-section">
+            <div class="memory-card" data-memory="1">
+                <img src="img/5.jpeg" alt="Memory 1">
+                <div class="memory-label">Pertemuan</div>
+            </div>
+            <div class="memory-card" data-memory="2">
+                <img src="img/11.jpeg" alt="Memory 2">
+                <div class="memory-label">True Love</div>
+            </div>
+            <div class="memory-card" data-memory="3">
+                <img src="img/9.jpeg" alt="Memory 3">
+                <div class="memory-label">Marahmu</div>
+            </div>
+            <div class="memory-card" data-memory="4">
+                <img src="img/7.jpeg" alt="Memory 4">
+                <div class="memory-label">Kebersamaan</div>
+            </div>
+        </div>
+        
+        <div class="surprise-section">
+            <button class="surprise-button" id="surpriseButton">Kejutan Khusus 🎁</button>
+            <div class="surprise-message" id="surpriseMessage"></div>
+        </div>
+        
+        <!-- Saved Messages Section -->
+        <div class="saved-messages">
+            <h3>Pesan yang Disimpan 💝</h3>
+            <div class="saved-container" id="savedMessagesContainer">
+                <!-- Saved messages will appear here -->
+            </div>
+        </div>
+        
+        <!-- Footer Copyright -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Tentang Cinta Kami</h4>
+                    <p>Setiap momen bersamamu adalah cerita terindah yang takkan pernah terlupakan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kenangan</h4>
+                    <p>Dalam setiap detik, ada cerita<br>Dalam setiap cerita, ada kenangan</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hubungi Hatiku</h4>
+                    <p>Selalu terbuka untukmu<br>Forever and always</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; <span id="currentYear"></span> Made with Muhamad Igar Alfaruq❤️ for Aprilia. All rights reserved.</p>
+                <p class="love-quote">"Cinta sejati tidak pernah berakhir"</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
